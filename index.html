@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jafet Flores | Ingeniero en TI</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+    --primary:#0f172a;
+    --secondary:#1e293b;
+    --accent:#3b82f6;
+    --light:#f8fafc;
+    --text:#1e293b;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter', sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    color:var(--light);
+    padding:40px 20px;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    background:white;
+    color:var(--text);
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 25px 60px rgba(0,0,0,0.4);
+    animation:fadeIn 1s ease;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+.header{
+    background:var(--primary);
+    color:white;
+    padding:40px;
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.header-left{
+    flex:1;
+}
+
+.profile-pic{
+    width:140px;
+    height:140px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid var(--accent);
+    box-shadow:0 10px 25px rgba(0,0,0,0.4);
+}
+
+.header h1{
+    font-size:32px;
+}
+
+.header h3{
+    font-weight:300;
+    margin-top:5px;
+    color:#60a5fa;
+}
+
+.buttons{
+    margin-top:15px;
+}
+
+button{
+    padding:10px 18px;
+    border:none;
+    border-radius:8px;
+    margin-right:10px;
+    cursor:pointer;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn-primary{
+    background:var(--accent);
+    color:white;
+}
+
+.btn-primary:hover{
+    background:#2563eb;
+}
+
+.btn-dark{
+    background:#111827;
+    color:white;
+}
+
+.btn-dark:hover{
+    background:black;
+}
+
+.content{
+    display:grid;
+    grid-template-columns:1fr 2fr;
+}
+
+.left{
+    background:#f1f5f9;
+    padding:30px;
+}
+
+.left h2{
+    margin-bottom:15px;
+    color:var(--primary);
+}
+
+.left p{
+    margin-bottom:10px;
+    font-size:14px;
+}
+
+.skill{
+    margin-bottom:15px;
+}
+
+.bar{
+    background:#cbd5e1;
+    height:8px;
+    border-radius:5px;
+    overflow:hidden;
+}
+
+.bar span{
+    display:block;
+    height:100%;
+    background:linear-gradient(90deg,#3b82f6,#2563eb);
+}
+
+.right{
+    padding:40px;
+}
+
+.section{
+    margin-bottom:30px;
+}
+
+.section h2{
+    margin-bottom:10px;
+    color:var(--primary);
+}
+
+.section h3{
+    margin-top:10px;
+    color:#334155;
+}
+
+.section p{
+    font-size:14px;
+    line-height:1.6;
+    color:#555;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#f1f5f9;
+    font-size:13px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .content{
+        grid-template-columns:1fr;
+    }
+    .header{
+        text-align:center;
+        flex-direction:column;
+    }
+    .profile-pic{
+        margin-bottom:20px;
+    }
+}
+
+@media print{
+    body{
+        background:white;
+    }
+    button{
+        display:none;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+
+        <img src="foto.jpg" alt="Jafet Flores" class="profile-pic">
+
+        <div class="header-left">
+            <h1>Jafet Flores</h1>
+            <h3>Ingeniería en Tecnologías de la Información | Especialización en Redes</h3>
+
+            <div class="buttons">
+                <button class="btn-primary" onclick="window.print()">Descargar PDF</button>
+                <button class="btn-dark" onclick="toggleMode()">Modo Oscuro</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="content">
+
+        <!-- LADO IZQUIERDO -->
+        <div class="left">
+            <h2>Contacto</h2>
+            <p>📍 Puebla, México</p>
+            <p>📧 jafetflores@email.com</p>
+            <p>📞 +52 XXX XXX XXXX</p>
+
+            <h2>Habilidades Técnicas</h2>
+
+            <div class="skill">Redes y Topologías
+                <div class="bar"><span style="width:90%"></span></div>
+            </div>
+
+            <div class="skill">Cisco Packet Tracer
+                <div class="bar"><span style="width:85%"></span></div>
+            </div>
+
+            <div class="skill">Configuración VLAN & Routing
+                <div class="bar"><span style="width:80%"></span></div>
+            </div>
+
+            <div class="skill">Java (POO)
+                <div class="bar"><span style="width:85%"></span></div>
+            </div>
+
+            <div class="skill">HTML & CSS
+                <div class="bar"><span style="width:85%"></span></div>
+            </div>
+
+            <div class="skill">Seguridad Informática Básica
+                <div class="bar"><span style="width:75%"></span></div>
+            </div>
+
+            <h2>Certificaciones</h2>
+            <p>CCNA (En preparación)</p>
+
+            <h2>Idiomas</h2>
+            <p>Español - Nativo</p>
+            <p>Inglés - Intermedio Técnico</p>
+
+        </div>
+
+        <!-- LADO DERECHO -->
+        <div class="right">
+
+            <div class="section">
+                <h2>Perfil Profesional</h2>
+                <p>
+                    Estudiante de Ingeniería en Tecnologías de la Información con enfoque en redes empresariales,
+                    infraestructura tecnológica y seguridad informática. Experiencia en simulación y configuración
+                    de redes mediante Cisco Packet Tracer, implementación de VLANs y fundamentos de routing.
+                    Desarrollo de proyectos en Java aplicando Programación Orientada a Objetos.
+                    Enfocado en certificaciones internacionales y crecimiento profesional continuo.
+                </p>
+            </div>
+
+            <div class="section">
+                <h2>Proyectos Destacados</h2>
+
+                <h3>Sistema de Reservación de Vuelos (Java)</h3>
+                <p>Proyecto completo en consola aplicando herencia, encapsulamiento, asociación y menú interactivo funcional.</p>
+
+                <h3>Simulación de Redes Empresariales</h3>
+                <p>Diseño e implementación de topologías en estrella y árbol, configuración de VLANs, direccionamiento IP y pruebas de conectividad.</p>
+
+                <h3>Implementación de Pila (Estructura de Datos)</h3>
+                <p>Desarrollo práctico en Java aplicando principios de estructuras de datos para manejo LIFO.</p>
+
+            </div>
+
+            <div class="section">
+                <h2>Educación</h2>
+                <h3>Ingeniería en Tecnologías de la Información</h3>
+                <p>2023 - Actualidad</p>
+            </div>
+
+            <div class="section">
+                <h2>Objetivo Profesional</h2>
+                <p>
+                    Especializarme en redes empresariales, obtener certificaciones como CCNA y posteriormente
+                    especializaciones en seguridad y administración de infraestructura.
+                    Aspiro a integrarme a empresas tecnológicas nacionales e internacionales
+                    donde pueda aportar soluciones escalables y seguras.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        © 2026 Jafet Flores | Currículum Profesional
+    </footer>
+
+</div>
+
+<script>
+function toggleMode(){
+    document.body.classList.toggle("dark");
+}
+</script>
+
+</body>
+</html>
